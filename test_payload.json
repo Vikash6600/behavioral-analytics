@@ -1,0 +1,9 @@
+{
+    "mode": "improved",
+    "session_duration": 25,
+    "scrolling_frequency": 150,
+    "content_switch_speed": 2.5,
+    "interaction_count": 10,
+    "pause_duration": 3,
+    "hour_of_day": 23
+}

@@ -1,0 +1,501 @@
+Age,Gender,Country,Academic_Level,Daily_Usage_Hours,Most_Used_Platform,Mental_Health_Score,Sleep_Hours,Conflicts,Addiction_Score
+23,Non-binary,USA,Undergraduate,2.7,LinkedIn,10,7.8,No,2
+21,Male,UK,Undergraduate,6.2,LinkedIn,6,6.9,No,9
+20,Non-binary,USA,PhD,4.6,Instagram,4,6.9,Yes,5
+20,Male,UK,Undergraduate,2.0,Facebook,7,7.7,No,1
+26,Non-binary,Australia,PhD,5.0,TikTok,5,6.6,No,6
+22,Female,USA,Graduate,0.7,LinkedIn,8,8.2,No,1
+20,Female,UK,Graduate,7.7,YouTube,5,5.7,Yes,10
+18,Female,USA,High School,4.4,YouTube,4,4.7,No,9
+24,Male,Canada,Undergraduate,4.3,Twitter,7,6.6,Yes,4
+19,Female,Australia,High School,3.1,Facebook,9,8.1,Yes,1
+22,Male,USA,Graduate,3.2,YouTube,9,6.4,No,7
+24,Male,USA,PhD,2.3,YouTube,9,7.0,No,6
+20,Female,UK,High School,3.6,YouTube,5,5.8,Yes,10
+26,Female,USA,Graduate,3.9,Facebook,9,7.8,No,2
+23,Male,Canada,PhD,7.1,YouTube,10,5.8,No,1
+24,Non-binary,Australia,Graduate,3.2,LinkedIn,8,6.7,No,1
+21,Male,UK,Undergraduate,4.7,YouTube,7,8.1,No,3
+20,Male,UK,High School,7.3,TikTok,6,6.1,No,10
+22,Female,Canada,Graduate,5.9,YouTube,6,5.5,Yes,9
+17,Non-binary,Australia,High School,3.6,LinkedIn,8,7.2,No,4
+17,Non-binary,Canada,High School,4.7,TikTok,6,6.3,No,8
+23,Male,Australia,PhD,9.3,Instagram,7,5.4,No,10
+16,Male,UK,Graduate,2.9,LinkedIn,10,7.2,No,3
+22,Male,Canada,PhD,3.9,Facebook,10,5.7,No,7
+24,Non-binary,India,Undergraduate,1.2,LinkedIn,6,9.0,No,4
+28,Non-binary,Australia,High School,1.0,LinkedIn,9,7.1,No,1
+17,Female,Canada,Graduate,4.1,Twitter,8,5.7,Yes,5
+26,Non-binary,India,Graduate,2.4,Facebook,10,6.9,No,1
+22,Non-binary,India,Graduate,8.1,TikTok,6,4.0,Yes,10
+24,Male,Australia,Undergraduate,1.5,Facebook,9,6.2,No,4
+22,Male,USA,High School,4.7,YouTube,8,5.9,Yes,9
+19,Male,Australia,Undergraduate,9.2,Instagram,4,5.7,No,10
+19,Male,Australia,Graduate,7.1,TikTok,6,7.0,No,10
+23,Non-binary,UK,High School,5.6,Facebook,7,8.2,No,4
+19,Female,UK,Graduate,1.4,LinkedIn,9,7.5,No,3
+24,Non-binary,India,PhD,4.0,Facebook,8,8.2,No,10
+23,Male,UK,Undergraduate,2.3,YouTube,9,6.2,Yes,5
+24,Non-binary,UK,Graduate,6.4,Instagram,5,6.0,Yes,7
+20,Non-binary,USA,Graduate,7.2,Instagram,4,6.1,No,10
+23,Female,USA,Graduate,2.2,YouTube,8,7.5,No,1
+23,Male,Australia,Graduate,4.1,LinkedIn,10,7.8,No,1
+19,Non-binary,Australia,PhD,6.5,TikTok,8,6.6,No,10
+23,Female,UK,Undergraduate,7.8,Instagram,8,6.6,No,7
+24,Female,Canada,PhD,2.5,Twitter,7,7.0,No,4
+28,Male,USA,Undergraduate,0.5,Twitter,6,8.5,No,1
+25,Male,UK,Graduate,5.6,TikTok,6,5.2,No,10
+19,Male,Canada,Graduate,4.4,YouTube,6,6.7,No,10
+23,Male,Canada,Undergraduate,1.6,Instagram,7,7.7,No,5
+19,Non-binary,USA,Undergraduate,5.3,TikTok,9,6.9,Yes,6
+20,Female,Canada,Graduate,3.1,Twitter,10,6.4,No,5
+18,Male,Canada,Undergraduate,5.8,Twitter,10,8.4,Yes,3
+20,Female,India,PhD,5.5,LinkedIn,8,5.6,No,9
+19,Non-binary,Canada,Graduate,5.4,TikTok,4,3.1,Yes,10
+18,Male,Australia,Undergraduate,6.3,LinkedIn,6,4.7,Yes,10
+26,Male,Australia,PhD,1.1,Facebook,9,8.8,No,1
+23,Non-binary,UK,Undergraduate,4.4,Facebook,8,6.1,Yes,7
+22,Male,USA,Undergraduate,4.3,LinkedIn,6,8.3,No,10
+16,Female,USA,Graduate,3.7,Facebook,9,7.5,No,3
+21,Non-binary,USA,PhD,2.0,LinkedIn,10,6.8,No,4
+19,Non-binary,India,High School,7.3,TikTok,9,6.1,No,10
+19,Female,UK,High School,2.9,Twitter,10,7.9,Yes,5
+22,Non-binary,India,PhD,6.6,YouTube,8,5.4,No,7
+21,Male,USA,PhD,6.2,Facebook,9,7.0,No,10
+22,Male,USA,Graduate,5.4,Facebook,8,6.1,Yes,8
+22,Female,USA,Graduate,5.2,YouTube,10,5.6,Yes,5
+18,Female,Australia,High School,6.3,Facebook,9,6.9,No,8
+21,Non-binary,Australia,Undergraduate,1.2,LinkedIn,7,7.7,No,5
+21,Female,USA,Graduate,2.3,YouTube,9,7.0,Yes,4
+19,Male,Australia,Graduate,4.5,YouTube,7,6.9,Yes,7
+22,Male,India,Graduate,0.5,LinkedIn,7,6.4,No,2
+22,Female,Australia,PhD,7.0,YouTube,7,6.8,No,8
+18,Male,USA,PhD,4.0,YouTube,8,6.5,Yes,5
+23,Female,UK,High School,8.6,TikTok,7,5.3,No,10
+20,Non-binary,Canada,Undergraduate,5.9,Instagram,7,6.2,Yes,7
+22,Non-binary,UK,Undergraduate,5.0,YouTube,10,8.0,No,10
+19,Male,Canada,Graduate,7.2,Instagram,10,6.0,Yes,9
+19,Male,India,Graduate,1.8,LinkedIn,7,5.3,No,3
+22,Male,India,PhD,4.7,Facebook,10,8.5,No,3
+19,Male,UK,Graduate,5.0,Twitter,10,5.2,Yes,10
+20,Non-binary,India,PhD,0.5,LinkedIn,9,9.2,No,4
+17,Male,India,Graduate,1.8,LinkedIn,8,7.5,Yes,4
+23,Male,Canada,Graduate,3.4,TikTok,8,6.8,No,6
+24,Female,India,High School,3.3,TikTok,10,5.5,Yes,7
+19,Non-binary,UK,PhD,7.1,YouTube,9,6.0,Yes,10
+28,Male,India,High School,6.5,LinkedIn,9,5.8,No,9
+26,Non-binary,Australia,High School,3.6,Instagram,10,7.6,Yes,1
+18,Female,UK,High School,1.6,Instagram,10,7.3,Yes,9
+22,Female,India,High School,7.3,Twitter,3,4.4,No,10
+23,Non-binary,USA,PhD,3.9,Facebook,7,4.8,Yes,5
+24,Male,Canada,Undergraduate,4.7,Facebook,6,5.6,No,4
+21,Non-binary,UK,High School,5.9,Twitter,8,5.2,Yes,8
+19,Non-binary,India,High School,2.8,LinkedIn,7,6.1,No,2
+27,Non-binary,India,High School,3.1,LinkedIn,8,6.4,No,4
+21,Female,India,Graduate,6.7,TikTok,6,6.7,Yes,9
+21,Female,UK,High School,0.6,Twitter,10,6.3,No,6
+21,Male,India,High School,6.7,TikTok,10,6.3,Yes,10
+21,Non-binary,Australia,High School,2.1,Twitter,8,5.8,No,2
+17,Non-binary,UK,PhD,1.7,LinkedIn,10,6.4,Yes,7
+21,Male,India,High School,8.5,Instagram,5,5.5,No,10
+23,Male,India,Graduate,3.4,TikTok,6,6.8,Yes,4
+24,Male,UK,PhD,7.8,Facebook,7,4.3,No,8
+20,Male,Canada,PhD,1.8,LinkedIn,8,6.6,No,1
+22,Non-binary,Canada,PhD,3.9,Twitter,6,6.6,Yes,6
+24,Non-binary,USA,Undergraduate,5.0,Twitter,7,5.5,Yes,10
+16,Non-binary,Australia,PhD,6.6,Instagram,8,5.4,No,7
+16,Male,Canada,Graduate,0.7,Twitter,9,7.8,No,1
+23,Non-binary,Australia,High School,0.7,Twitter,6,7.7,No,1
+22,Non-binary,Australia,PhD,2.3,Facebook,10,6.9,No,1
+24,Male,Canada,PhD,1.7,YouTube,10,8.0,No,1
+19,Non-binary,India,PhD,4.2,LinkedIn,8,6.6,Yes,6
+22,Female,USA,High School,5.2,TikTok,8,7.6,Yes,8
+20,Female,Australia,Undergraduate,4.5,TikTok,8,6.2,Yes,7
+22,Female,UK,Graduate,9.7,Instagram,6,6.0,Yes,10
+20,Female,Australia,PhD,0.5,Twitter,5,6.8,Yes,5
+22,Female,Canada,Undergraduate,7.4,Facebook,6,6.1,Yes,10
+16,Male,India,High School,4.5,Twitter,5,7.4,No,9
+23,Female,Australia,Graduate,3.2,Twitter,10,7.7,Yes,6
+22,Female,Canada,Undergraduate,3.1,Twitter,9,6.2,No,2
+22,Non-binary,Canada,Graduate,3.0,Twitter,9,7.6,No,6
+20,Non-binary,Australia,Undergraduate,3.5,Twitter,7,6.0,No,6
+24,Non-binary,USA,Undergraduate,1.2,LinkedIn,10,8.5,No,2
+27,Female,UK,Undergraduate,2.5,YouTube,4,6.0,No,10
+23,Male,Canada,High School,3.9,YouTube,6,7.1,No,10
+22,Female,India,PhD,4.2,YouTube,9,7.5,No,5
+19,Female,USA,Undergraduate,4.9,YouTube,10,8.4,Yes,10
+20,Male,USA,Undergraduate,3.5,TikTok,8,6.8,Yes,9
+16,Male,Australia,Graduate,8.6,TikTok,6,5.3,Yes,10
+17,Non-binary,USA,Graduate,5.6,Twitter,5,6.4,No,5
+20,Female,UK,Undergraduate,8.8,TikTok,3,5.1,No,10
+21,Male,Australia,Undergraduate,1.4,YouTube,8,7.5,No,4
+27,Female,Canada,Graduate,7.8,Instagram,4,5.4,No,10
+22,Non-binary,UK,Undergraduate,3.0,LinkedIn,8,7.1,No,4
+20,Non-binary,Australia,Undergraduate,2.9,Facebook,7,7.1,No,3
+22,Female,Australia,PhD,2.5,LinkedIn,3,8.8,No,8
+25,Non-binary,India,Undergraduate,0.5,Twitter,8,7.5,No,1
+19,Male,Canada,High School,0.8,LinkedIn,10,9.5,No,4
+24,Female,UK,PhD,3.2,TikTok,9,6.5,No,1
+24,Non-binary,India,PhD,3.5,Twitter,9,6.6,No,6
+20,Non-binary,Australia,High School,6.3,YouTube,8,5.0,No,9
+21,Male,India,PhD,6.2,TikTok,9,4.9,No,7
+20,Non-binary,Australia,PhD,6.1,YouTube,4,5.5,Yes,7
+23,Female,UK,PhD,2.9,TikTok,4,8.9,No,9
+22,Female,India,High School,3.8,Facebook,8,6.3,No,5
+25,Female,Australia,Undergraduate,4.2,Facebook,7,6.9,No,5
+22,Male,UK,PhD,0.6,Twitter,10,6.5,No,2
+21,Male,Canada,PhD,4.0,Twitter,7,7.1,No,3
+22,Male,India,Graduate,2.0,Twitter,5,7.8,No,7
+23,Female,Australia,High School,4.5,Twitter,10,7.6,No,7
+16,Female,Canada,High School,1.4,YouTube,8,6.9,No,4
+19,Female,India,High School,5.9,TikTok,6,5.5,Yes,8
+19,Male,India,Undergraduate,0.5,LinkedIn,10,6.9,No,1
+29,Non-binary,UK,Graduate,6.5,TikTok,5,6.2,No,10
+20,Female,Australia,High School,5.7,Instagram,8,8.8,No,8
+19,Female,UK,High School,5.4,TikTok,7,8.1,Yes,10
+24,Non-binary,Australia,Graduate,2.9,YouTube,10,7.8,Yes,6
+17,Male,Australia,High School,1.5,LinkedIn,8,7.3,No,4
+22,Non-binary,Canada,Undergraduate,2.8,Instagram,9,7.5,No,5
+25,Female,Canada,PhD,5.7,YouTube,7,6.8,Yes,5
+23,Male,India,PhD,5.9,Instagram,5,6.5,No,5
+25,Female,Canada,Undergraduate,3.9,Facebook,8,7.5,No,5
+24,Male,UK,Graduate,3.0,Facebook,7,7.2,No,3
+21,Male,UK,Undergraduate,4.4,Facebook,10,6.2,No,3
+21,Non-binary,Australia,Graduate,3.1,Facebook,9,8.5,No,6
+17,Female,India,PhD,4.5,YouTube,8,7.5,No,8
+20,Male,Australia,Undergraduate,8.3,TikTok,6,7.8,No,8
+26,Female,USA,Graduate,8.7,TikTok,5,4.9,Yes,10
+17,Male,UK,Undergraduate,2.2,Twitter,6,6.3,No,5
+22,Non-binary,Canada,High School,8.6,Instagram,8,4.4,Yes,10
+21,Non-binary,India,PhD,6.8,Instagram,7,4.8,No,9
+23,Female,Australia,Graduate,4.6,Twitter,7,9.1,Yes,5
+20,Male,UK,High School,4.4,TikTok,10,6.0,Yes,10
+20,Male,India,High School,2.3,Twitter,7,7.8,Yes,7
+22,Non-binary,India,PhD,1.0,YouTube,10,9.3,No,1
+20,Female,Canada,Undergraduate,4.6,Facebook,9,7.0,Yes,10
+21,Female,India,High School,3.9,Instagram,6,5.4,Yes,8
+27,Non-binary,Australia,Undergraduate,2.0,LinkedIn,8,7.6,No,6
+29,Non-binary,USA,Graduate,2.9,Twitter,10,6.6,No,5
+27,Female,India,Graduate,5.2,Facebook,8,6.1,No,9
+24,Female,USA,PhD,5.0,YouTube,10,7.6,No,8
+23,Female,USA,Graduate,3.7,YouTube,10,7.0,No,2
+23,Female,India,PhD,3.2,Facebook,10,7.1,Yes,6
+22,Male,India,High School,1.3,YouTube,10,8.4,Yes,9
+21,Female,Australia,Undergraduate,3.4,LinkedIn,10,7.2,No,3
+22,Female,Canada,Undergraduate,6.7,TikTok,6,6.2,No,9
+25,Non-binary,Canada,PhD,3.4,Instagram,7,7.1,Yes,10
+17,Non-binary,UK,High School,2.9,Twitter,10,7.5,No,3
+20,Female,USA,Undergraduate,6.8,LinkedIn,2,4.5,No,10
+20,Male,UK,High School,2.0,Facebook,9,8.1,Yes,3
+18,Female,USA,Graduate,7.2,Instagram,7,6.5,Yes,10
+18,Male,UK,PhD,0.5,LinkedIn,8,7.2,No,3
+21,Non-binary,India,PhD,4.7,Twitter,10,5.3,No,5
+25,Male,Canada,Graduate,4.7,Twitter,9,7.1,Yes,8
+23,Non-binary,Australia,Graduate,8.2,Instagram,8,5.7,Yes,10
+26,Female,India,High School,4.1,Instagram,8,8.6,Yes,3
+22,Female,Australia,PhD,4.1,TikTok,7,7.6,No,4
+16,Female,India,High School,3.1,Facebook,4,4.6,No,9
+24,Female,Canada,High School,6.4,TikTok,7,5.1,No,8
+18,Male,Australia,PhD,8.5,TikTok,6,6.3,No,10
+22,Female,USA,High School,0.5,LinkedIn,7,7.6,No,1
+21,Female,Canada,Graduate,7.6,Twitter,6,6.4,No,10
+26,Male,Australia,High School,7.3,Instagram,5,5.9,No,10
+23,Female,USA,PhD,7.3,Instagram,9,6.4,No,6
+25,Female,UK,Undergraduate,4.4,Twitter,7,8.8,No,9
+22,Female,India,PhD,1.7,LinkedIn,8,7.0,Yes,6
+23,Female,Australia,PhD,2.9,YouTube,10,7.1,No,8
+23,Female,Australia,Undergraduate,4.1,Facebook,9,6.9,Yes,4
+21,Non-binary,India,Graduate,0.5,LinkedIn,10,8.2,Yes,2
+26,Male,USA,PhD,3.0,TikTok,8,5.6,No,8
+27,Male,USA,High School,4.6,Instagram,8,7.7,Yes,7
+24,Female,Canada,Graduate,6.8,TikTok,9,4.4,No,10
+20,Non-binary,UK,Graduate,6.3,TikTok,8,6.6,Yes,8
+19,Female,Australia,Graduate,3.9,Twitter,9,8.0,No,3
+24,Male,UK,PhD,0.7,LinkedIn,6,8.9,No,1
+18,Female,USA,PhD,1.4,YouTube,8,8.7,No,3
+21,Male,USA,PhD,5.0,YouTube,5,6.6,No,10
+20,Female,Canada,High School,0.9,Twitter,10,7.3,No,4
+20,Male,Canada,PhD,4.8,Instagram,10,6.2,Yes,8
+23,Non-binary,India,High School,5.1,LinkedIn,7,6.7,Yes,8
+21,Non-binary,Canada,High School,5.4,Instagram,8,7.1,No,8
+21,Non-binary,USA,PhD,4.2,YouTube,9,4.8,No,7
+24,Male,Australia,High School,3.3,TikTok,8,9.1,No,6
+18,Non-binary,India,Graduate,4.2,LinkedIn,6,5.7,Yes,10
+21,Non-binary,USA,High School,4.4,Twitter,9,7.5,Yes,7
+23,Female,UK,Undergraduate,8.8,YouTube,7,5.3,Yes,10
+25,Female,UK,Graduate,7.9,TikTok,5,6.3,No,10
+18,Female,Australia,High School,6.1,TikTok,7,5.4,Yes,10
+22,Female,India,High School,6.3,Instagram,8,7.7,No,6
+24,Male,UK,Graduate,5.4,LinkedIn,8,5.2,No,9
+21,Female,Australia,High School,8.3,Instagram,7,5.4,No,9
+22,Male,India,Undergraduate,1.8,Twitter,10,6.0,No,1
+19,Non-binary,India,PhD,0.5,LinkedIn,6,7.2,No,7
+25,Male,UK,PhD,4.1,Instagram,10,9.0,No,2
+16,Non-binary,India,Graduate,7.6,LinkedIn,3,4.3,Yes,10
+29,Female,India,PhD,8.3,Instagram,8,6.1,Yes,10
+24,Male,India,PhD,6.1,Instagram,7,6.3,Yes,8
+21,Non-binary,UK,PhD,0.6,Twitter,7,7.7,No,1
+22,Non-binary,Australia,PhD,6.8,Facebook,4,6.9,No,6
+24,Male,Canada,Undergraduate,2.0,Twitter,9,7.2,No,1
+22,Female,USA,High School,2.8,TikTok,9,6.5,No,1
+23,Male,India,Undergraduate,3.0,LinkedIn,9,7.7,No,7
+22,Non-binary,India,Undergraduate,3.1,Twitter,9,7.2,No,4
+22,Male,Canada,Undergraduate,1.6,LinkedIn,5,6.9,No,9
+18,Non-binary,Australia,Undergraduate,4.1,Instagram,9,6.0,No,6
+25,Male,UK,Graduate,4.2,Instagram,6,7.0,No,10
+18,Non-binary,UK,Graduate,6.1,TikTok,8,6.8,Yes,10
+21,Male,Australia,Undergraduate,4.1,YouTube,10,6.6,No,10
+20,Male,UK,High School,2.8,TikTok,10,7.1,Yes,3
+26,Male,UK,Undergraduate,7.4,YouTube,8,5.2,No,10
+20,Male,Australia,High School,5.1,Instagram,5,5.9,Yes,8
+18,Male,UK,PhD,4.1,Facebook,8,6.0,Yes,4
+22,Male,Canada,PhD,5.7,YouTube,7,4.3,No,10
+18,Male,Canada,Graduate,7.3,Facebook,5,6.2,Yes,10
+23,Non-binary,Australia,High School,4.2,Twitter,6,7.3,No,6
+17,Male,USA,PhD,3.8,Twitter,6,6.0,No,9
+25,Male,Canada,PhD,6.7,Instagram,6,4.9,No,10
+22,Female,Australia,Graduate,10.1,Instagram,6,5.4,Yes,10
+22,Non-binary,Australia,High School,3.7,Twitter,10,7.6,No,2
+18,Non-binary,India,PhD,0.5,Facebook,7,8.4,No,1
+23,Male,USA,Graduate,9.0,Twitter,8,5.3,Yes,10
+21,Male,Canada,High School,5.8,Twitter,8,6.0,No,8
+19,Non-binary,USA,High School,6.0,Twitter,6,6.0,Yes,10
+19,Female,India,Graduate,3.1,LinkedIn,10,7.1,No,5
+21,Male,USA,Undergraduate,7.1,Instagram,8,7.2,Yes,9
+18,Non-binary,India,Graduate,1.9,Facebook,7,7.1,Yes,5
+22,Non-binary,Australia,High School,4.1,LinkedIn,9,6.7,Yes,7
+16,Female,Canada,Undergraduate,2.1,YouTube,6,7.2,No,6
+26,Female,USA,Graduate,7.9,TikTok,10,5.4,No,9
+20,Male,USA,High School,2.8,Facebook,7,6.9,No,5
+22,Female,Australia,Graduate,4.0,Twitter,10,7.2,No,6
+17,Non-binary,Australia,Undergraduate,1.1,Facebook,6,8.6,No,2
+18,Non-binary,India,Undergraduate,1.9,TikTok,10,8.0,No,2
+16,Female,India,High School,4.4,Instagram,5,7.1,Yes,10
+21,Male,Australia,PhD,6.7,Instagram,5,6.1,Yes,10
+21,Non-binary,USA,Undergraduate,2.9,LinkedIn,7,6.2,No,3
+21,Female,Canada,PhD,7.4,YouTube,3,4.4,Yes,10
+21,Female,India,Undergraduate,4.2,Instagram,7,7.8,Yes,10
+24,Non-binary,USA,Undergraduate,3.0,YouTube,7,9.3,No,5
+22,Female,Canada,PhD,6.6,Twitter,8,7.6,Yes,7
+23,Non-binary,USA,High School,2.6,Twitter,9,9.2,Yes,3
+22,Non-binary,Australia,PhD,1.3,Facebook,10,6.6,No,1
+18,Male,UK,PhD,5.1,Facebook,9,7.7,Yes,10
+19,Male,India,Graduate,2.7,TikTok,8,8.7,No,4
+25,Female,India,Undergraduate,6.6,Instagram,10,6.5,No,5
+24,Female,UK,Graduate,4.1,Twitter,10,7.0,No,6
+23,Male,Australia,High School,7.6,Instagram,5,5.3,Yes,9
+16,Non-binary,USA,PhD,9.6,Instagram,5,4.0,Yes,10
+22,Male,India,PhD,5.6,Facebook,6,7.2,No,7
+22,Non-binary,Canada,High School,5.0,Instagram,9,8.1,No,7
+23,Female,UK,PhD,5.3,LinkedIn,5,6.6,No,8
+20,Male,Canada,Undergraduate,4.4,TikTok,10,7.3,No,4
+22,Female,Australia,Undergraduate,7.4,Twitter,10,6.0,No,9
+16,Non-binary,India,Graduate,5.5,YouTube,10,6.7,No,7
+21,Male,Australia,Undergraduate,1.6,Facebook,7,7.3,No,2
+23,Female,India,Graduate,8.8,TikTok,4,5.7,Yes,10
+25,Female,UK,Graduate,2.8,Facebook,8,7.0,Yes,4
+23,Non-binary,USA,Graduate,2.8,LinkedIn,6,7.6,No,3
+24,Non-binary,Australia,PhD,2.3,LinkedIn,8,9.1,No,3
+24,Non-binary,Australia,High School,0.5,LinkedIn,5,6.1,No,7
+20,Female,USA,PhD,9.1,Twitter,6,4.7,No,10
+28,Female,Australia,Undergraduate,8.1,YouTube,9,6.8,No,9
+24,Female,Canada,PhD,4.4,Instagram,7,5.9,Yes,8
+20,Female,USA,Undergraduate,5.4,Facebook,8,7.3,No,10
+18,Female,Canada,Undergraduate,3.6,Twitter,4,6.2,No,6
+21,Non-binary,UK,High School,7.0,Facebook,5,6.5,No,10
+25,Male,USA,PhD,6.7,Instagram,5,5.8,No,8
+25,Female,USA,Graduate,9.3,Instagram,6,6.8,Yes,9
+22,Female,Canada,Graduate,0.5,YouTube,9,8.2,No,1
+17,Female,Canada,PhD,5.0,YouTube,5,6.0,No,1
+21,Male,India,Undergraduate,7.5,YouTube,6,7.4,Yes,9
+23,Non-binary,Canada,High School,2.0,YouTube,10,7.7,No,5
+21,Non-binary,Australia,Graduate,3.6,YouTube,6,6.0,Yes,7
+23,Non-binary,UK,High School,5.8,YouTube,10,5.4,No,6
+21,Non-binary,Canada,Graduate,2.5,Facebook,9,4.8,No,6
+21,Male,India,PhD,3.1,LinkedIn,5,7.6,No,4
+24,Male,Australia,Undergraduate,0.5,LinkedIn,6,8.1,No,4
+21,Non-binary,India,Undergraduate,0.8,YouTube,8,8.9,No,1
+22,Male,India,PhD,7.8,TikTok,6,4.6,Yes,10
+24,Male,UK,Undergraduate,4.4,YouTube,6,6.3,No,7
+18,Male,Australia,Undergraduate,0.8,LinkedIn,10,8.2,No,1
+18,Non-binary,UK,PhD,6.7,TikTok,8,8.0,Yes,8
+21,Non-binary,Australia,Graduate,5.7,LinkedIn,5,5.6,No,7
+19,Female,India,Graduate,4.2,Twitter,9,8.4,No,3
+21,Non-binary,Canada,Graduate,0.9,Facebook,9,8.6,No,1
+31,Female,UK,High School,3.6,LinkedIn,7,6.2,No,8
+22,Female,Canada,High School,1.1,Twitter,8,8.6,No,7
+25,Female,UK,Graduate,3.1,Facebook,9,8.3,Yes,7
+23,Female,USA,PhD,2.3,YouTube,10,6.7,No,2
+20,Male,Australia,Undergraduate,2.1,YouTube,10,7.8,Yes,2
+22,Male,India,PhD,6.8,Facebook,8,5.9,Yes,7
+23,Female,USA,Graduate,3.6,Twitter,10,7.9,No,10
+23,Male,Canada,Undergraduate,4.7,Twitter,7,6.8,No,7
+21,Male,Canada,Undergraduate,4.3,YouTube,6,8.0,Yes,10
+25,Female,USA,High School,5.3,TikTok,6,4.3,Yes,10
+21,Female,Canada,Graduate,1.0,LinkedIn,10,7.2,No,3
+21,Non-binary,USA,Undergraduate,4.8,Instagram,6,6.2,Yes,10
+21,Male,Australia,PhD,7.9,Instagram,9,7.1,No,7
+23,Male,India,Undergraduate,5.5,Instagram,8,5.5,Yes,6
+25,Non-binary,Australia,PhD,4.6,Instagram,8,6.8,Yes,7
+23,Female,Australia,Undergraduate,2.1,LinkedIn,6,8.3,No,4
+27,Male,UK,High School,2.0,Twitter,9,6.7,Yes,6
+23,Female,UK,PhD,6.5,TikTok,9,6.7,No,8
+21,Male,Australia,High School,6.8,Instagram,7,7.8,No,5
+25,Non-binary,Australia,Undergraduate,3.8,Twitter,9,4.7,No,4
+21,Male,Canada,High School,4.7,YouTube,9,6.8,No,4
+23,Female,USA,High School,5.0,TikTok,9,7.2,No,3
+25,Non-binary,USA,High School,4.4,TikTok,9,7.5,Yes,10
+21,Non-binary,India,Graduate,2.3,LinkedIn,8,7.3,No,5
+17,Non-binary,Canada,Graduate,3.4,TikTok,9,5.9,Yes,10
+21,Female,USA,High School,5.2,TikTok,10,6.5,Yes,5
+22,Male,USA,High School,6.0,YouTube,8,6.7,No,9
+16,Non-binary,Canada,High School,6.9,Instagram,3,5.3,No,10
+26,Male,India,High School,5.2,Instagram,10,7.4,No,8
+26,Female,India,Undergraduate,5.5,YouTube,4,6.4,No,7
+19,Female,Canada,PhD,8.3,YouTube,7,5.3,No,10
+22,Female,Canada,High School,7.4,Facebook,7,5.2,Yes,9
+18,Male,Canada,Undergraduate,2.8,Twitter,7,7.1,No,3
+17,Male,Australia,High School,3.8,YouTube,9,5.3,Yes,8
+17,Female,India,High School,3.4,Twitter,8,6.2,No,8
+16,Female,UK,PhD,4.2,YouTube,9,6.6,No,6
+19,Non-binary,India,PhD,3.4,YouTube,10,6.2,No,4
+27,Male,USA,PhD,3.9,YouTube,5,6.1,No,2
+17,Non-binary,UK,Undergraduate,6.0,TikTok,4,6.7,No,10
+20,Non-binary,Canada,Undergraduate,5.8,TikTok,9,7.9,Yes,7
+19,Non-binary,India,High School,0.5,Twitter,8,7.1,No,1
+21,Male,Australia,Graduate,3.2,LinkedIn,7,6.8,No,5
+23,Female,India,PhD,3.3,Instagram,8,8.4,No,4
+24,Non-binary,India,PhD,4.5,YouTube,8,7.6,No,4
+23,Male,USA,Undergraduate,0.7,LinkedIn,9,7.9,No,1
+21,Non-binary,Canada,Undergraduate,0.5,YouTube,9,7.3,No,2
+18,Non-binary,Canada,Graduate,6.5,Facebook,9,5.2,Yes,10
+20,Female,UK,Undergraduate,9.1,TikTok,8,4.1,No,10
+19,Female,UK,PhD,8.3,Instagram,7,5.3,No,10
+21,Female,India,Undergraduate,5.6,Facebook,4,7.1,No,10
+17,Female,UK,Graduate,6.1,YouTube,5,7.3,No,7
+18,Male,UK,Graduate,5.1,TikTok,9,6.2,No,10
+26,Male,India,High School,2.9,Twitter,5,6.9,No,3
+24,Non-binary,UK,Undergraduate,8.7,Instagram,5,4.1,Yes,10
+22,Non-binary,Canada,PhD,2.4,Twitter,7,7.7,No,4
+23,Male,UK,High School,3.0,LinkedIn,8,6.7,Yes,6
+20,Female,Australia,High School,5.0,TikTok,9,8.1,No,4
+24,Non-binary,Australia,Graduate,4.8,TikTok,9,7.7,No,5
+23,Male,USA,Graduate,0.9,YouTube,6,6.6,No,4
+27,Female,UK,High School,8.5,Facebook,8,6.1,No,5
+20,Male,India,Graduate,1.4,LinkedIn,8,7.0,No,2
+16,Female,UK,High School,5.5,Facebook,7,5.3,No,10
+19,Non-binary,UK,Graduate,2.6,TikTok,10,6.9,No,9
+18,Non-binary,Australia,High School,5.0,Facebook,7,6.0,Yes,10
+17,Male,USA,Undergraduate,3.5,LinkedIn,10,7.4,No,4
+22,Female,UK,PhD,3.2,Facebook,7,7.3,No,6
+20,Female,Australia,High School,3.8,LinkedIn,10,6.8,No,4
+16,Female,UK,PhD,6.5,YouTube,5,5.1,No,8
+26,Non-binary,USA,Graduate,0.5,Twitter,10,10.0,No,1
+21,Female,UK,High School,4.6,Facebook,9,7.1,Yes,8
+22,Non-binary,India,High School,3.6,Twitter,7,6.8,Yes,10
+23,Female,Australia,Undergraduate,1.9,YouTube,9,8.1,No,2
+20,Male,India,PhD,7.7,TikTok,5,6.6,Yes,10
+19,Male,India,PhD,1.2,Facebook,10,7.0,No,4
+23,Male,India,High School,7.0,TikTok,6,6.4,No,10
+24,Female,Australia,PhD,5.5,Twitter,9,7.5,No,6
+25,Female,USA,Undergraduate,3.9,Twitter,7,5.9,No,4
+19,Male,UK,High School,5.2,Instagram,7,5.6,Yes,6
+22,Female,Australia,PhD,4.0,YouTube,9,6.0,No,7
+17,Male,Canada,Graduate,2.5,YouTube,6,6.5,No,7
+21,Female,India,Undergraduate,3.5,Twitter,9,5.0,Yes,4
+22,Non-binary,UK,High School,4.6,Facebook,5,8.0,Yes,1
+22,Female,Australia,PhD,7.6,Facebook,7,7.0,Yes,9
+24,Non-binary,Australia,Undergraduate,3.6,TikTok,9,7.4,No,7
+30,Female,India,High School,4.8,Facebook,7,6.1,No,2
+19,Male,UK,PhD,3.2,Facebook,8,6.5,Yes,5
+25,Male,UK,High School,4.0,Twitter,7,6.8,No,6
+24,Male,Australia,Graduate,2.3,YouTube,7,6.7,No,1
+19,Female,UK,PhD,3.0,Facebook,9,8.0,No,4
+24,Female,Australia,High School,3.7,Facebook,8,7.3,No,5
+20,Non-binary,Canada,High School,0.9,Twitter,10,7.6,No,4
+24,Female,India,Undergraduate,6.5,Twitter,7,6.1,No,6
+21,Non-binary,USA,PhD,5.2,YouTube,7,7.6,No,5
+22,Non-binary,Australia,Graduate,4.2,LinkedIn,3,5.3,Yes,9
+18,Female,UK,PhD,4.5,TikTok,7,6.5,No,10
+22,Male,USA,Undergraduate,6.1,TikTok,5,6.8,Yes,10
+21,Female,Canada,Graduate,5.3,Twitter,4,5.3,No,10
+23,Female,Australia,PhD,1.2,LinkedIn,10,6.8,No,1
+26,Non-binary,UK,Graduate,2.2,Facebook,8,8.0,No,5
+20,Non-binary,Canada,PhD,3.7,YouTube,6,6.9,No,7
+20,Female,Australia,High School,3.5,Facebook,2,5.9,No,7
+29,Non-binary,India,PhD,7.1,TikTok,6,5.9,No,9
+23,Female,Australia,High School,3.1,TikTok,10,8.2,No,5
+23,Female,India,Graduate,3.0,LinkedIn,9,7.8,No,3
+20,Female,Canada,High School,4.2,Facebook,6,8.3,No,2
+22,Non-binary,India,High School,5.6,Instagram,8,6.5,No,6
+26,Non-binary,Canada,PhD,0.8,YouTube,8,6.9,No,1
+21,Male,India,Undergraduate,7.3,YouTube,7,5.8,No,5
+20,Male,India,PhD,2.2,LinkedIn,10,7.0,No,4
+18,Female,UK,Graduate,4.5,Facebook,10,7.2,Yes,10
+18,Non-binary,India,Graduate,3.9,Instagram,7,5.6,No,9
+24,Non-binary,UK,Graduate,5.3,Instagram,8,6.1,No,4
+28,Non-binary,UK,Graduate,2.3,Instagram,10,7.5,Yes,5
+21,Female,Canada,Undergraduate,2.3,LinkedIn,10,7.1,No,1
+26,Male,Australia,Graduate,1.2,Twitter,8,7.4,No,4
+17,Female,Canada,Graduate,4.9,YouTube,5,8.5,Yes,9
+20,Non-binary,USA,Undergraduate,3.9,LinkedIn,7,6.9,No,7
+27,Non-binary,USA,Graduate,3.6,Twitter,5,7.6,No,3
+23,Male,USA,PhD,7.0,Twitter,6,6.3,Yes,10
+18,Non-binary,India,Undergraduate,6.7,Instagram,6,6.9,Yes,10
+22,Non-binary,USA,High School,3.1,YouTube,10,7.0,No,3
+20,Non-binary,Australia,PhD,4.2,TikTok,8,7.5,No,3
+25,Female,India,Graduate,8.3,Instagram,3,4.9,Yes,10
+19,Non-binary,Canada,High School,4.6,LinkedIn,9,4.7,Yes,5
+24,Non-binary,India,High School,4.0,Facebook,7,5.8,No,8
+22,Male,UK,PhD,5.2,Twitter,5,8.4,No,10
+22,Male,Canada,Undergraduate,3.7,TikTok,7,5.6,No,8
+21,Female,India,Graduate,8.5,Instagram,6,4.0,Yes,10
+23,Male,Canada,High School,5.8,YouTube,2,5.8,Yes,10
+23,Non-binary,Australia,Undergraduate,4.8,YouTube,6,7.8,No,8
+25,Non-binary,UK,Undergraduate,0.5,LinkedIn,8,8.2,Yes,3
+23,Female,UK,PhD,2.0,LinkedIn,8,6.7,No,1
+18,Non-binary,India,Undergraduate,4.4,LinkedIn,9,5.5,No,7
+16,Female,India,Graduate,4.1,TikTok,6,8.0,No,6
+23,Female,UK,PhD,4.6,LinkedIn,6,6.4,No,10
+27,Female,Canada,PhD,6.0,Facebook,6,6.3,No,6
+23,Male,UK,Undergraduate,4.8,Facebook,9,8.0,No,1
+25,Non-binary,India,Undergraduate,2.0,Facebook,9,7.0,Yes,10
+31,Non-binary,Australia,Graduate,5.2,Facebook,8,6.3,No,9
+21,Male,India,PhD,9.1,Instagram,7,5.5,No,10
+23,Non-binary,Australia,PhD,7.2,Instagram,6,5.2,No,6
+23,Female,USA,PhD,7.1,TikTok,10,6.3,No,7
+24,Female,Australia,Undergraduate,1.8,Facebook,10,7.1,No,5
+21,Female,USA,PhD,3.9,YouTube,7,5.3,No,8
+23,Non-binary,UK,Undergraduate,6.5,Instagram,7,6.1,Yes,8
+24,Non-binary,USA,Undergraduate,6.3,Instagram,6,6.6,No,2
+25,Female,USA,High School,3.0,Twitter,9,6.2,Yes,5
+25,Male,Canada,High School,5.2,Twitter,5,7.1,No,10
+22,Female,Canada,Undergraduate,2.3,LinkedIn,5,7.5,No,6
+18,Non-binary,UK,High School,2.8,Instagram,10,5.6,Yes,6
+26,Non-binary,Canada,Graduate,1.9,LinkedIn,6,5.7,No,8
+21,Male,USA,High School,2.9,Twitter,9,7.3,No,6
+26,Non-binary,Canada,PhD,4.8,TikTok,6,5.2,Yes,10
+19,Female,UK,High School,3.6,TikTok,8,7.3,No,6
+19,Non-binary,USA,Undergraduate,2.5,LinkedIn,10,6.3,No,6
+16,Male,UK,Graduate,3.6,Instagram,6,5.4,Yes,10
+17,Male,Canada,Undergraduate,3.7,TikTok,8,5.9,No,7
+19,Female,Canada,Graduate,4.4,Facebook,7,6.1,Yes,10
+26,Male,UK,High School,2.9,TikTok,10,8.0,No,1
+24,Non-binary,Australia,High School,7.1,Facebook,5,4.8,No,10
+22,Non-binary,India,Graduate,5.1,YouTube,8,6.8,No,3
+25,Non-binary,Australia,Graduate,6.3,Twitter,7,5.9,Yes,6
+23,Male,Australia,Graduate,4.1,LinkedIn,10,6.7,No,4
+23,Non-binary,Canada,Undergraduate,2.0,YouTube,8,7.4,No,4
+20,Non-binary,Canada,High School,2.7,LinkedIn,7,8.0,No,1
+27,Male,India,PhD,8.3,TikTok,7,4.2,No,9
+22,Female,UK,Graduate,4.6,YouTube,6,6.4,No,5
+19,Male,Canada,Undergraduate,2.3,Facebook,7,7.2,No,6
+26,Female,Australia,Graduate,2.8,Twitter,9,7.4,No,5
+22,Male,India,Undergraduate,5.5,Twitter,5,6.8,No,10
+24,Male,Australia,Graduate,4.0,Instagram,9,6.8,Yes,6
+25,Non-binary,Australia,Undergraduate,10.2,Instagram,3,4.1,Yes,10
+24,Non-binary,Australia,Graduate,3.5,Twitter,6,8.4,Yes,8
+20,Female,India,Undergraduate,8.9,TikTok,5,7.3,No,9
+24,Non-binary,USA,PhD,4.7,TikTok,8,6.5,No,1
+21,Non-binary,UK,PhD,4.1,TikTok,10,6.3,No,2
+24,Female,Canada,PhD,3.4,Facebook,9,6.7,No,5

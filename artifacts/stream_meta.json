@@ -1,0 +1,1 @@
+{"model_type": "xgb_stream", "feature_names": ["screen_time_minutes", "interaction_count", "rolling_avg_screen_time_7d", "daily_interaction_velocity", "late_night_usage_flag", "hour_of_day"], "params": {"n_estimators": 150, "max_depth": 4, "learning_rate": 0.1}}

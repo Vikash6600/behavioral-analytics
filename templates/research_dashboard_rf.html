@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XGBoost Model UI - Social Media Addiction Prediction</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            min-height: 100vh;
+        }
+
+        /* ── Topbar ── */
+        .topbar {
+            background: #0f172a;
+            padding: 0 32px;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .topbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .topbar-brand span {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #f8fafc;
+            letter-spacing: -0.02em;
+        }
+
+        .topbar-brand small {
+            color: #64748b;
+            font-size: 0.76rem;
+            font-weight: 400;
+        }
+
+        .model-badge {
+            background: rgba(99, 102, 241, 0.15);
+            border: 1px solid rgba(99, 102, 241, 0.35);
+            color: #a5b4fc;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 600;
+        }
+
+        /* ── Main layout ── */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 28px 24px;
+        }
+
+        /* ── Upload card ── */
+        .upload-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 28px 32px;
+            margin-bottom: 24px;
+        }
+
+        .upload-card h2 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+
+        .upload-card p {
+            font-size: 0.83rem;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .upload-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .file-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 18px;
+            border: 1.5px dashed #cbd5e1;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            color: #475569;
+            background: #f8fafc;
+            transition: border-color 0.2s;
+        }
+
+        .file-label:hover {
+            border-color: #6366f1;
+            color: #6366f1;
+        }
+
+        #fileInput {
+            display: none;
+        }
+
+        #fileName {
+            font-size: 0.83rem;
+            color: #475569;
+        }
+
+        .btn {
+            padding: 9px 22px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.87rem;
+            font-weight: 600;
+            transition: all 0.18s;
+        }
+
+        .btn-primary {
+            background: #6366f1;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #4f46e5;
+        }
+
+        .btn-primary:disabled {
+            background: #94a3b8;
+            cursor: not-allowed;
+        }
+
+        .btn-outline {
+            background: white;
+            border: 1.5px solid #e2e8f0;
+            color: #475569;
+        }
+
+        .btn-outline:hover {
+            border-color: #6366f1;
+            color: #6366f1;
+        }
+
+        .loading-bar {
+            height: 3px;
+            background: #e2e8f0;
+            border-radius: 3px;
+            margin-top: 16px;
+            overflow: hidden;
+            display: none;
+        }
+
+        .loading-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #6366f1, #8b5cf6);
+            border-radius: 3px;
+            animation: loadAnim 1.2s ease-in-out infinite;
+        }
+
+        @keyframes loadAnim {
+            0% {
+                width: 0%;
+                margin-left: 0;
+            }
+
+            50% {
+                width: 60%;
+                margin-left: 20%;
+            }
+
+            100% {
+                width: 0%;
+                margin-left: 100%;
+            }
+        }
+
+        /* ── Results area ── */
+        #results {
+            display: none;
+        }
+
+        /* ── Metrics row ── */
+        .metrics-row {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 14px;
+            margin-bottom: 22px;
+        }
+
+        .metric-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 18px 20px;
+        }
+
+        .metric-label {
+            font-size: 0.71rem;
+            font-weight: 600;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+            margin-bottom: 6px;
+        }
+
+        .metric-value {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1;
+        }
+
+        .metric-sub {
+            font-size: 0.75rem;
+            color: #94a3b8;
+            margin-top: 3px;
+        }
+
+        /* ── Charts row ── */
+        .charts-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 22px;
+        }
+
+        .chart-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .chart-card h3 {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #374151;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        /* Risk distribution pills */
+        .distribution {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            padding-top: 6px;
+        }
+
+        .dist-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .dist-label {
+            width: 58px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .dist-bar-bg {
+            flex: 1;
+            height: 10px;
+            background: #f1f5f9;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .dist-bar-fill {
+            height: 100%;
+            border-radius: 999px;
+            transition: width .5s;
+        }
+
+        .dist-count {
+            font-size: 0.8rem;
+            color: #64748b;
+            width: 32px;
+            text-align: right;
+        }
+
+        .color-high {
+            background: #ef4444;
+        }
+
+        .color-medium {
+            background: #f59e0b;
+        }
+
+        .color-low {
+            background: #10b981;
+        }
+
+        .label-high {
+            color: #ef4444;
+        }
+
+        .label-medium {
+            color: #f59e0b;
+        }
+
+        .label-low {
+            color: #10b981;
+        }
+
+        /* CM grid */
+        .cm-grid {
+            display: grid;
+            grid-template-columns: auto 1fr 1fr;
+            grid-template-rows: auto 1fr 1fr;
+            gap: 4px;
+            font-size: 0.8rem;
+        }
+
+        .cm-header {
+            color: #94a3b8;
+            font-weight: 600;
+            text-align: center;
+            padding: 4px;
+        }
+
+        .cm-cell {
+            border-radius: 7px;
+            padding: 16px 10px;
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: 800;
+        }
+
+        .cm-tp {
+            background: #ecfdf5;
+            color: #065f46;
+        }
+
+        .cm-fp {
+            background: #fff7ed;
+            color: #92400e;
+        }
+
+        .cm-fn {
+            background: #fff7ed;
+            color: #92400e;
+        }
+
+        .cm-tn {
+            background: #ecfdf5;
+            color: #065f46;
+        }
+
+        .cm-row-label {
+            color: #64748b;
+            font-size: 0.74rem;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 6px;
+            font-weight: 500;
+        }
+
+        /* ── Table ── */
+        .table-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .table-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 20px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .table-header h3 {
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .table-search {
+            padding: 7px 12px;
+            border: 1px solid #e2e8f0;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 0.83rem;
+            color: #374151;
+            outline: none;
+            width: 200px;
+        }
+
+        .table-search:focus {
+            border-color: #6366f1;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead th {
+            background: #f8fafc;
+            padding: 10px 14px;
+            font-size: 0.73rem;
+            font-weight: 700;
+            color: #64748b;
+            text-align: left;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            user-select: none;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        thead th:hover {
+            color: #6366f1;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #f1f5f9;
+            transition: background 0.1s;
+        }
+
+        tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        tbody tr:hover {
+            background: #fafbff;
+        }
+
+        tbody td {
+            padding: 10px 14px;
+            font-size: 0.84rem;
+        }
+
+        .risk-pill {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+        }
+
+        .pill-High {
+            background: #fef2f2;
+            color: #dc2626;
+        }
+
+        .pill-Medium {
+            background: #fffbeb;
+            color: #d97706;
+        }
+
+        .pill-Low {
+            background: #ecfdf5;
+            color: #059669;
+        }
+
+        .risk-bar-mini {
+            width: 70px;
+            height: 6px;
+            background: #f1f5f9;
+            border-radius: 999px;
+            overflow: hidden;
+            display: inline-block;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+
+        .risk-bar-mini-fill {
+            height: 100%;
+            border-radius: 999px;
+        }
+
+        .pagination {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 20px;
+            border-top: 1px solid #f1f5f9;
+            font-size: 0.82rem;
+            color: #64748b;
+        }
+
+        .page-controls {
+            display: flex;
+            gap: 6px;
+        }
+
+        .page-btn {
+            padding: 5px 12px;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            background: white;
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-family: inherit;
+            transition: all 0.15s;
+        }
+
+        .page-btn:hover {
+            border-color: #6366f1;
+            color: #6366f1;
+        }
+
+        .page-btn.active {
+            background: #6366f1;
+            color: white;
+            border-color: #6366f1;
+        }
+
+        .page-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        /* ── Alert ── */
+        .alert {
+            padding: 12px 18px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            margin-top: 12px;
+            display: none;
+        }
+
+        .alert-error {
+            background: #fef2f2;
+            color: #dc2626;
+            border: 1px solid #fecaca;
+        }
+
+        @media (max-width: 900px) {
+            .metrics-row {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .charts-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ── Insight Modal CSS ── */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(15, 23, 42, 0.4);
+            backdrop-filter: blur(4px);
+        }
+
+        .modal-content {
+            background-color: #ffffff;
+            margin: 10% auto;
+            padding: 30px;
+            border: 1px solid #e2e8f0;
+            width: 50%;
+            max-width: 600px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .close-btn {
+            color: #94a3b8;
+            float: right;
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close-btn:hover {
+            color: #0f172a;
+        }
+
+        .modal-header {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+
+        .modal-sub {
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .insight-box {
+            background: #f8fafc;
+            border-left: 4px solid #6366f1;
+            padding: 16px;
+            border-radius: 8px;
+            color: #334155;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            min-height: 80px;
+        }
+
+        .insight-loading {
+            display: none;
+            color: #6366f1;
+            font-weight: 600;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        .clickable-row {
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+
+        .clickable-row:hover {
+            background-color: #f1f5f9;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <!-- Main -->
+    <div class="container">
+
+        <!-- Upload Section -->
+        <div class="upload-card">
+            <h2>Upload Dataset</h2>
+            <p>Upload a CSV with the Kaggle Social Media & Screen Time dataset to run risk predictions across all
+                records.</p>
+            <div class="upload-row">
+                <label class="file-label" for="fileInput">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
+                        <polyline points="17 8 12 3 7 8" />
+                        <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                    Choose CSV file
+                </label>
+                <input type="file" id="fileInput" accept=".csv" onchange="onFileSelect(this)">
+                <span id="fileName">No file chosen</span>
+                <button class="btn btn-primary" id="runBtn" onclick="runAnalysis()" disabled>Run Analysis</button>
+
+            </div>
+            <div class="loading-bar" id="loadingBar">
+                <div class="loading-bar-fill"></div>
+            </div>
+            <div class="alert alert-error" id="alertBox"></div>
+        </div>
+
+        <!-- Results -->
+        <div id="results">
+
+
+
+            <!-- Metrics -->
+            <div class="metrics-row">
+                <div class="metric-card">
+                    <div class="metric-label">Accuracy</div>
+                    <div class="metric-value" id="mAcc">—</div>
+                    <div class="metric-sub">overall correct</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Precision</div>
+                    <div class="metric-value" id="mPrec">—</div>
+                    <div class="metric-sub">high-risk precision</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Recall</div>
+                    <div class="metric-value" id="mRec">—</div>
+                    <div class="metric-sub">high-risk recall</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">F1 Score</div>
+                    <div class="metric-value" id="mF1">—</div>
+                    <div class="metric-sub">harmonic mean</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">AUC-ROC</div>
+                    <div class="metric-value" id="mAuc">—</div>
+                    <div class="metric-sub">discrimination</div>
+                </div>
+            </div>
+
+
+
+            <!-- Charts row -->
+            <div class="charts-row">
+
+                <!-- Risk distribution -->
+                <div class="chart-card">
+                    <h3>Risk Distribution</h3>
+                    <div class="distribution">
+                        <div class="dist-row">
+                            <span class="dist-label label-high">High</span>
+                            <div class="dist-bar-bg">
+                                <div class="dist-bar-fill color-high" id="barHigh" style="width:0%"></div>
+                            </div>
+                            <span class="dist-count" id="cntHigh">0</span>
+                        </div>
+                        <div class="dist-row">
+                            <span class="dist-label label-medium">Medium</span>
+                            <div class="dist-bar-bg">
+                                <div class="dist-bar-fill color-medium" id="barMedium" style="width:0%"></div>
+                            </div>
+                            <span class="dist-count" id="cntMedium">0</span>
+                        </div>
+                        <div class="dist-row">
+                            <span class="dist-label label-low">Low</span>
+                            <div class="dist-bar-bg">
+                                <div class="dist-bar-fill color-low" id="barLow" style="width:0%"></div>
+                            </div>
+                            <span class="dist-count" id="cntLow">0</span>
+                        </div>
+                    </div>
+                    <div style="margin-top:22px">
+                        <canvas id="donutChart" height="140"></canvas>
+                    </div>
+                </div>
+
+                <!-- Risk score histogram -->
+                <div class="chart-card">
+                    <h3>Risk Score Histogram</h3>
+                    <canvas id="histChart" height="200"></canvas>
+                </div>
+
+                <!-- Confusion matrix -->
+                <div class="chart-card">
+                    <h3>Confusion Matrix</h3>
+                    <div class="cm-grid" id="cmGrid">
+                        <div></div>
+                        <div class="cm-header">Pred Low</div>
+                        <div class="cm-header">Pred High</div>
+                        <div class="cm-row-label">Actual Low</div>
+                        <div class="cm-cell cm-tn" id="cmTN">—</div>
+                        <div class="cm-cell cm-fp" id="cmFP">—</div>
+                        <div class="cm-row-label">Actual High</div>
+                        <div class="cm-cell cm-fn" id="cmFN">—</div>
+                        <div class="cm-cell cm-tp" id="cmTP">—</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-card">
+                <div class="table-header">
+                    <h3 id="tableTitle">User Risk Predictions</h3>
+                    <div style="display:flex;gap:8px;align-items:center;">
+                        <select id="filterRisk" onchange="applyFilters()"
+                            style="padding:7px 10px;border:1px solid #e2e8f0;border-radius:7px;font-family:inherit;font-size:0.83rem;color:#374151;outline:none;">
+                            <option value="">All Risk Levels</option>
+                            <option value="High">High Only</option>
+                            <option value="Medium">Medium Only</option>
+                            <option value="Low">Low Only</option>
+                        </select>
+                        <input class="table-search" id="searchBox" placeholder="Search occupation, gender..."
+                            oninput="applyFilters()">
+                    </div>
+                </div>
+                <div style="overflow-x:auto;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th onclick="sortTable('row')">#</th>
+                                <th onclick="sortTable('age')">Age</th>
+                                <th onclick="sortTable('gender')">Gender</th>
+                                <th onclick="sortTable('occupation')">Occupation</th>
+                                <th onclick="sortTable('daily_hours')">Daily Hours</th>
+                                <th onclick="sortTable('addiction_level')">Addiction Level</th>
+                                <th onclick="sortTable('risk_score')">Risk Score</th>
+                                <th onclick="sortTable('risk_category')">Risk Level</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody"></tbody>
+                    </table>
+                </div>
+                <div class="pagination">
+                    <span id="pageInfo">—</span>
+                    <div class="page-controls">
+                        <button class="page-btn" id="prevBtn" onclick="changePage(-1)">← Prev</button>
+                        <span id="pageNums"></span>
+                        <button class="page-btn" id="nextBtn" onclick="changePage(1)">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><!-- /results -->
+
+    </div>
+
+    <!-- AI Insight Modal -->
+    <div id="insightModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn"
+                onclick="document.getElementById('insightModal').style.display='none'">&times;</span>
+            <div class="modal-header">Personalized AI Insight</div>
+            <div class="modal-sub" id="insightSubTitle">Generated by LLM Engine API</div>
+
+            <div style="display:flex; justify-content: space-between; margin-bottom: 15px;">
+                <div style="font-size: 0.85rem; color: #64748b;">
+                    <strong>Profile:</strong> <span id="modProfile">...</span><br>
+                    <strong>Daily Use:</strong> <span id="modHours">...</span>h
+                </div>
+                <div style="text-align: right;">
+                    <div style="font-size: 0.8rem; font-weight:600; color: #94a3b8;">Risk Score</div>
+                    <div id="modRisk" style="font-size: 1.5rem; font-weight: 700; color: #ef4444;">--%</div>
+                </div>
+            </div>
+
+            <div class="insight-loading" id="insightLoader">Local LLM is thinking... (this may take a few seconds)</div>
+            <div class="insight-box" id="insightText">
+                Click a row in the table to generate personalized mitigation strategies.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let allRows = [];
+        let filteredRows = [];
+        let currentPage = 1;
+        const PAGE_SIZE = 15;
+        let sortKey = 'row';
+        let sortDir = 1;
+        let donutChart = null;
+        let histChart = null;
+
+        function onFileSelect(inp) {
+            const name = inp.files[0]?.name || 'No file chosen';
+            document.getElementById('fileName').textContent = name;
+            document.getElementById('runBtn').disabled = !inp.files[0];
+        }
+
+        async function runAnalysis() {
+            const file = document.getElementById('fileInput').files[0];
+            if (!file) return;
+            const fd = new FormData();
+            fd.append('file', file);
+            await doRequest(fd);
+        }
+
+        async function loadDemo() {
+            document.getElementById('fileName').textContent = 'social_media_data.csv (demo)';
+            // Fetch the built-in demo file and wrap in FormData
+            const resp = await fetch('/api/stream_data');  // just to check server is live
+            // Instead: POST to predict_dataset with the stored file path signal
+            // Best approach: special query param
+            const fd = new FormData();
+            // Fetch the demo CSV from the server as a blob
+            const csvResp = await fetch('/static/demo_data.csv');
+            if (!csvResp.ok) {
+                // Fall back: ask user to use the file picker
+                showError('Demo CSV not found at /static/demo_data.csv. Please upload data/social_media_data.csv manually.');
+                return;
+            }
+            const blob = await csvResp.blob();
+            fd.append('file', new File([blob], 'demo.csv', { type: 'text/csv' }));
+            await doRequest(fd);
+        }
+
+
+
+        async function doRequest(formData) {
+            setLoading(true);
+            hideError();
+            try {
+                const res = await fetch('/api/predict_dataset', { method: 'POST', body: formData });
+                const data = await res.json();
+                if (!res.ok) { showError(data.error || 'Server error'); return; }
+
+                renderResults(data);
+
+            } catch (e) {
+                showError('Connection error: ' + e.message);
+            } finally {
+                setLoading(false);
+            }
+        }
+
+
+
+        function renderResults(data) {
+            document.getElementById('results').style.display = 'block';
+
+            // Metrics
+            const m = data.metrics;
+            document.getElementById('mAcc').textContent = pct(m.accuracy);
+            document.getElementById('mPrec').textContent = pct(m.precision);
+            document.getElementById('mRec').textContent = pct(m.recall);
+            document.getElementById('mF1').textContent = pct(m.f1);
+            document.getElementById('mAuc').textContent = pct(m.auc);
+
+            // Risk distribution bars
+            const s = data.summary;
+            const total = data.total_records;
+            const barPct = (n) => (n / total * 100).toFixed(1) + '%';
+            document.getElementById('barHigh').style.width = barPct(s.high);
+            document.getElementById('barMedium').style.width = barPct(s.medium);
+            document.getElementById('barLow').style.width = barPct(s.low);
+            document.getElementById('cntHigh').textContent = s.high;
+            document.getElementById('cntMedium').textContent = s.medium;
+            document.getElementById('cntLow').textContent = s.low;
+
+            // Donut
+            if (donutChart) donutChart.destroy();
+            donutChart = new Chart(document.getElementById('donutChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['High', 'Medium', 'Low'],
+                    datasets: [{ data: [s.high, s.medium, s.low], backgroundColor: ['#ef4444', '#f59e0b', '#10b981'], borderWidth: 0 }]
+                },
+                options: {
+                    cutout: '68%',
+                    plugins: {
+                        legend: { position: 'bottom', labels: { font: { size: 11, family: 'Inter' }, boxWidth: 10, padding: 12 } }
+                    }
+                }
+            });
+
+            // Histogram
+            const scores = data.rows.map(r => r.risk_score);
+            const bins = Array(10).fill(0);
+            scores.forEach(s => { const i = Math.min(9, Math.floor(s * 10)); bins[i]++; });
+            if (histChart) histChart.destroy();
+            histChart = new Chart(document.getElementById('histChart'), {
+                type: 'bar',
+                data: {
+                    labels: ['0.0', '0.1', '0.2', '0.3', '0.4', '0.5', '0.6', '0.7', '0.8', '0.9'],
+                    datasets: [{
+                        label: 'Count',
+                        data: bins,
+                        backgroundColor: bins.map((_, i) => i >= 7 ? '#ef4444' : i >= 4 ? '#f59e0b' : '#10b981'),
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    scales: {
+                        x: { grid: { display: false }, ticks: { font: { size: 10 } } },
+                        y: { grid: { color: '#f1f5f9' }, ticks: { font: { size: 10 } } }
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            // Confusion matrix
+            const cm = m.confusion_matrix;
+            if (cm && cm.length === 2) {
+                document.getElementById('cmTN').textContent = cm[0][0];
+                document.getElementById('cmFP').textContent = cm[0][1];
+                document.getElementById('cmFN').textContent = cm[1][0];
+                document.getElementById('cmTP').textContent = cm[1][1];
+            } else {
+                document.getElementById('cmTN').textContent = '—';
+                document.getElementById('cmFP').textContent = '—';
+                document.getElementById('cmFN').textContent = '—';
+                document.getElementById('cmTP').textContent = '—';
+            }
+
+            // Table
+            allRows = data.rows;
+            filteredRows = [...allRows];
+            currentPage = 1;
+            document.getElementById('tableTitle').textContent =
+                'User Risk Predictions — ' + total + ' records';
+            renderTable();
+
+            // Scroll to results
+            document.getElementById('results').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ── Table helpers ─────────────────────────────────────────────────────────
+        function renderTable() {
+            const start = (currentPage - 1) * PAGE_SIZE;
+            const page = filteredRows.slice(start, start + PAGE_SIZE);
+            const tbody = document.getElementById('tableBody');
+            tbody.innerHTML = '';
+
+            page.forEach(r => {
+                const color = r.risk_category === 'High' ? '#ef4444' : r.risk_category === 'Medium' ? '#f59e0b' : '#10b981';
+                // Pass the entire row object safely to the modal handler
+                const rowData = encodeURIComponent(JSON.stringify(r));
+                tbody.innerHTML += `
+        <tr class="clickable-row" onclick="openInsightModal(decodeURIComponent('${rowData}'))">
+            <td style="color:#94a3b8">${r.row}</td>
+            <td>${r.age}</td>
+            <td>${r.gender}</td>
+            <td>${r.occupation}</td>
+            <td>${r.daily_hours.toFixed(1)}h</td>
+            <td><span style="font-weight:600">${r.addiction_level}</span></td>
+            <td>
+                ${(r.risk_score * 100).toFixed(1)}%
+                <span class="risk-bar-mini"><span class="risk-bar-mini-fill" style="width:${(r.risk_score * 100).toFixed(0)}%;background:${color}"></span></span>
+            </td>
+            <td><span class="risk-pill pill-${r.risk_category}">${r.risk_category}</span></td>
+        </tr>`;
+            });
+
+            // Pagination info
+            const total = filteredRows.length;
+            const pages = Math.ceil(total / PAGE_SIZE);
+            document.getElementById('pageInfo').textContent =
+                `Showing ${Math.min(start + 1, total)}–${Math.min(start + PAGE_SIZE, total)} of ${total}`;
+
+            // Page numbers
+            const pn = document.getElementById('pageNums');
+            pn.innerHTML = '';
+            for (let i = 1; i <= Math.min(pages, 5); i++) {
+                const b = document.createElement('button');
+                b.className = 'page-btn' + (i === currentPage ? ' active' : '');
+                b.textContent = i;
+                b.onclick = () => { currentPage = i; renderTable(); };
+                pn.appendChild(b);
+            }
+            document.getElementById('prevBtn').disabled = currentPage === 1;
+            document.getElementById('nextBtn').disabled = currentPage >= pages;
+        }
+
+        function changePage(delta) {
+            const pages = Math.ceil(filteredRows.length / PAGE_SIZE);
+            currentPage = Math.max(1, Math.min(pages, currentPage + delta));
+            renderTable();
+        }
+
+        function applyFilters() {
+            const search = document.getElementById('searchBox').value.toLowerCase();
+            const riskFilter = document.getElementById('filterRisk').value;
+            filteredRows = allRows.filter(r => {
+                const matchSearch = !search ||
+                    r.occupation.toLowerCase().includes(search) ||
+                    r.gender.toLowerCase().includes(search);
+                const matchRisk = !riskFilter || r.risk_category === riskFilter;
+                return matchSearch && matchRisk;
+            });
+            currentPage = 1;
+            renderTable();
+        }
+
+        function sortTable(key) {
+            if (sortKey === key) sortDir = -sortDir;
+            else { sortKey = key; sortDir = 1; }
+            filteredRows.sort((a, b) => {
+                const av = a[key], bv = b[key];
+                return typeof av === 'number' ? (av - bv) * sortDir : String(av).localeCompare(String(bv)) * sortDir;
+            });
+            renderTable();
+        }
+
+        async function openInsightModal(rowDataStr) {
+            const user = JSON.parse(rowDataStr);
+
+            // UI Updates
+            document.getElementById('insightModal').style.display = 'block';
+            document.getElementById('modProfile').textContent = `${user.age}yo ${user.gender} ${user.occupation}`;
+            document.getElementById('modHours').textContent = user.daily_hours.toFixed(1);
+
+            const riskElem = document.getElementById('modRisk');
+            riskElem.textContent = (user.risk_score * 100).toFixed(1) + '%';
+            riskElem.style.color = user.risk_category === 'High' ? '#ef4444' : user.risk_category === 'Medium' ? '#f59e0b' : '#10b981';
+
+            // Show Loader
+            const loader = document.getElementById('insightLoader');
+            const textBox = document.getElementById('insightText');
+            loader.style.display = 'block';
+            textBox.style.display = 'none';
+
+            try {
+                const res = await fetch('/api/user_insights', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(user)
+                });
+                const data = await res.json();
+
+                loader.style.display = 'none';
+                if (data.error) {
+                    textBox.innerHTML = `<span style="color:#ef4444">Error generating insight: ${data.error}</span>`;
+                } else {
+                    textBox.innerHTML = data.advice;
+                }
+                textBox.style.display = 'block';
+            } catch (e) {
+                loader.style.display = 'none';
+                textBox.innerHTML = `<span style="color:#ef4444">Connection Error: Could not reach LLM engine.</span>`;
+                textBox.style.display = 'block';
+            }
+        }
+
+        // Close modal if clicked outside
+        window.onclick = function (event) {
+            const modal = document.getElementById('insightModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        // ── UI helpers ────────────────────────────────────────────────────────────
+        function pct(v) { return (v === 'N/A' || isNaN(v)) ? 'N/A' : (v * 100).toFixed(1) + '%'; }
+        function setLoading(on) {
+            document.getElementById('loadingBar').style.display = on ? 'block' : 'none';
+            document.getElementById('runBtn').disabled = on;
+            document.getElementById('runBtn').textContent = on ? 'Analysing...' : 'Run Analysis';
+        }
+        function showError(msg) {
+            const el = document.getElementById('alertBox');
+            el.textContent = msg;
+            el.style.display = 'block';
+        }
+        function hideError() { document.getElementById('alertBox').style.display = 'none'; }
+
+        // ── Auto-load demo if demo CSV is available in /static ───────────────────
+        window.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const r = await fetch('/static/demo_data.csv', { method: 'HEAD' });
+                if (r.ok) {
+                    document.getElementById('fileName').textContent = 'demo data ready';
+                }
+            } catch (e) { }
+        });
+    </script>
+</body>
+
+</html>

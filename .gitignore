@@ -1,0 +1,28 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# CatBoost info
+catboost_info/
+
+# Zip files
+*.zip
+*.tar.gz
+*.rar
+
+# Project archives
+behavioral-analytics.zip
+
+# Uploads directory
+uploads/
+
+# OS specific files
+.DS_Store
+Thumbs.db

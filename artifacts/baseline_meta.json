@@ -1,0 +1,1 @@
+{"selected_baseline": "GitHub-KNN-7-distance", "feature_names": ["session_duration", "scrolling_frequency", "content_switch_speed", "interaction_count", "pause_duration", "hour_of_day", "scrolls_per_min", "avg_view_time", "engagement_ratio", "continuous_usage", "hour_sin", "hour_cos"], "train_time_sec": 0.01587500000005093}
